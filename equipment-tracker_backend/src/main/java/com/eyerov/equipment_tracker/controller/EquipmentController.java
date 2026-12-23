@@ -16,7 +16,8 @@ import com.eyerov.equipment_tracker.service.EquipmentService;
 @RequestMapping("/api/equipment")
 @CrossOrigin(origins = {
     "http://localhost:5173",
-    "http://localhost:3000"
+    "http://localhost:3000",
+    "https://eyerov-equipment-tracker-n4rd.onrender.com"
 })
 public class EquipmentController {
 
